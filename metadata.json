@@ -1,0 +1,6 @@
+{
+  "name": "QuotaStat Mondiale — Analizzatore BTTS & Soglie Campionati",
+  "description": "Strumento statistico professionale per il calcolo probabilistico Gol/NoGol (BTTS) tramite quote 1X2 e Under/Over con soglie calibrate su 57 campionati nazionali mondiali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
